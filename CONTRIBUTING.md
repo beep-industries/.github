@@ -79,13 +79,13 @@ All commits must follow the [**Conventional Commits**](https://www.conventionalc
 | `front` |
 | `files` |
 | `ci` |
-| `messages` |
+| `message` |
 | `users` |
 | `authn` |
 | `communities` |
 | `authz` |
 | `conferencing` |
-| `notifications` |
+| `notification` |
 | `content` |
 
 ### Branch format
