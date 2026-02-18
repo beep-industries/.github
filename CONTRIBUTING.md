@@ -52,7 +52,7 @@ They ensure readability, consistency, and code quality across all microservices.
 
 ### Commit format
 
-All commits must follow the [**Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification**.
+All commits must follow the [**Conventional Commits**](https://www.conventionalcommits.org/en/v1.0.0/) specification.
 
 ```jsx
 <type>(<scope>): <short description>
@@ -79,13 +79,14 @@ All commits must follow the [**Conventional Commits](https://www.conventionalcom
 | `front` |
 | `files` |
 | `ci` |
-| `message` |
+| `messages` |
 | `users` |
 | `authn` |
 | `communities` |
 | `authz` |
 | `conferencing` |
-| `notification` |
+| `notifications` |
+| `content` |
 
 ### Branch format
 
