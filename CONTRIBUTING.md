@@ -126,7 +126,7 @@ In the PR body, make sure to:
 - Explain **why** this change is needed
 - List any **tests performed**
 
-**Before submitting a PR:**
+**Before merging a PR:**
 
 - [ ]  Code is formatted and linted
 - [ ]  All tests pass
